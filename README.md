@@ -1,2 +1,3 @@
 # Dev_tmgRepository
-I am dev tamnang  and from 2082-9-15 I am using github. this is my first repository
+I am dev tamnang  and from 2082-9-15 I am using github. this is my first repository.
+author of this project is Dev tamang
